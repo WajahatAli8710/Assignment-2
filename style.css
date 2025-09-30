@@ -1,0 +1,43 @@
+@font-face {
+    font-family: NeueMachina ;
+    src: url(PPNeueMachina-Regular.otf);
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial;
+color:#fff;
+}
+html, body {
+height: 100%;
+width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background:url(./pexels-messina-24244289.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 6%;
+}
+#inner{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+#inner h1{
+    font-size: 58px;
+    font-family: NeueMachina;
+}
+#inner button{
+    padding: 12px 20px;
+    font-size: 18px;
+    font-family: arial;
+    border: none;
+    background-color: #001835;
+    border-radius: 50px;
+    cursor: pointer;
+    /* display: inline-block; */
+    width: fit-content;
+}
